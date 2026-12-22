@@ -1,0 +1,63 @@
+{
+  "videos": [
+    {
+      "title": "browines",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScC2INPZ90CZ0X-_JM_KExzVNciTffP9FqCiduhziChQ&s=10",
+      "videoUrl": "https://www.youtube.com/embed/MzDCMii-3W8?si=ElmxgYRnrHV2MZzi",
+      "id": 1
+    },
+    {
+      "title": "cupcake",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScsCsjScZ5MZoAaCPS-LhmY7QbkKgHZ0hghslojbcPGQ&s=10",
+      "videoUrl": "https://www.youtube.com/embed/9ak8iu8UzQg?si=ElmxgYRnrHV2MZzi",
+      "id": 2
+    }
+  ],
+  "category": [
+    {
+      "category": "cakes",
+      "recipes": [
+        {
+          "title": "browines",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScC2INPZ90CZ0X-_JM_KExzVNciTffP9FqCiduhziChQ&s=10",
+          "videoUrl": "https://www.youtube.com/embed/MzDCMii-3W8?si=ElmxgYRnrHV2MZzi",
+          "id": 1
+        },
+        {
+          "title": "cupcake",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScsCsjScZ5MZoAaCPS-LhmY7QbkKgHZ0hghslojbcPGQ&s=10",
+          "videoUrl": "https://www.youtube.com/embed/9ak8iu8UzQg?si=ElmxgYRnrHV2MZzi",
+          "id": 2
+        },
+        {
+          "title": "cupcake",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScsCsjScZ5MZoAaCPS-LhmY7QbkKgHZ0hghslojbcPGQ&s=10",
+          "videoUrl": "https://www.youtube.com/embed/9ak8iu8UzQg?si=ElmxgYRnrHV2MZzi",
+          "id": 2
+        }
+      ],
+      "id": 1
+    },
+    {
+      "category": "deserts",
+      "recipes": [],
+      "id": 2
+    }
+  ],
+  "history": [
+    {
+      "rid": 1,
+      "recipe": "browines",
+      "url": "https://www.youtube.com/embed/Z1OLG7F3HD4?si=ElmxgYRnrHV2MZzi",
+      "date": "2026-12-21T05:19:52.076Z",
+      "id": 1
+    },
+    {
+      "rid": 2,
+      "recipe": "cupcake",
+      "url": "https://www.youtube.com/embed/9ak8iu8UzQg?si=ElmxgYRnrHV2MZzi",
+      "date": "2026-12-21T10:42:24.220Z",
+      "id": 2
+    }
+  ]
+}
